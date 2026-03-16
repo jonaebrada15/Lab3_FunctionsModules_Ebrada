@@ -1,5 +1,5 @@
 # main.py
-import Lab3_Functions_Ebrada.grades as grades
+import grades
 
 # Student Identity Configuration
 LAST_NAME = "Ebrada"    # Replace with your surname
